@@ -1,0 +1,13 @@
+version: "3.1"
+
+nlu:
+- intent: relatar_problema
+  examples: |
+    - Estou com problemas no [acesso](problema:login)
+    - Esqueci minha senha e não consigo fazer [login](problema:login)
+    - Queria ver as opções para [mudar meu plano](problema:planos)
+    - Como faço um [upgrade](problema:planos) na minha assinatura?
+    - O aplicativo está [travando](problema:tecnico) toda hora
+    - Minhas músicas [não tocam offline](problema:tecnico)
+    - Quero cancelar, tenho um problema de [cobrança](problema:complexo)
+    - Preciso falar com um [atendente](problema:complexo)

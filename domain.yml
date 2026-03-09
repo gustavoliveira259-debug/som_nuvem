@@ -1,0 +1,21 @@
+version: "3.1"
+
+intents:
+  - relatar_problema
+
+entities:
+  - problema
+
+slots:
+  problema:
+    type: text
+    mappings:
+      - type: from_entity
+        entity: problema
+
+actions:
+  - action_fornecer_suporte
+
+responses:
+  utter_transferir_humano:
+    - text: "Certo, vou encaminhar você para um de nossos especialistas humanos para resolver isso. Um momento, por favor."
